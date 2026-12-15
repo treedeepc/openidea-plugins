@@ -1,4 +1,5 @@
 repository = "https://github.com/treedeepc/openidea-markdown-exporter"
+suggest = ["README.md", "README.markdown", "README.zh-CN.md", "CHANGELOG.md", "CONTRIBUTING.md", "AGENTS.md", "readme.md", "docs/index.md"]
 
 [[versions]]
 version = "0.2.0"
@@ -19,3 +20,8 @@ sha256 = "b6b869515660039ca0be56036c120cb75d6fc84932321676f1fcb439acdb1cce"
 version = "0.2.4"
 package = "https://github.com/treedeepc/openidea-markdown-exporter/releases/download/v0.2.4/treedeep.mdgo-0.2.4.oiplugin"
 sha256 = "18d20ced999f856996598859571dcd53ae831c77e5d855b58c991e9f8ea58d48"
+
+[[versions]]
+version = "0.2.8"
+package = "https://github.com/treedeepc/openidea-markdown-exporter/releases/download/v0.2.8/treedeep.mdgo-0.2.8.oiplugin"
+sha256 = "ea1007e8d75571529c171271eeb31674f921d8e4afa434bebad8daf13870c9ef"
